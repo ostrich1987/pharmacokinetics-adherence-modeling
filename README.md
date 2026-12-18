@@ -1,4 +1,6 @@
 # Pharmacokinetics & Adherence Modeling
+(Still stress-testing project and working on adherence trials currently) 
+
 
 Modular Python/Colab notebooks studying how elimination half-life and missed-dose catch-up rules affect Time-in-Range (TIR), spike risk, and peak exposure.
 
@@ -20,3 +22,4 @@ Discrete-hour one-compartment exponential decay:
 
 ## Scope & Limitations
 Educational applied-math simulation; not clinical advice or patient-specific dosing guidance.
+
